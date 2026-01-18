@@ -1,0 +1,657 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{B12702AD-ABFB-343A-A199-8E24837244A3}</ProjectGuid>
+    <Keyword>QtVS_v304</Keyword>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+    <QtMsBuild Condition="'$(QtMsBuild)'=='' or !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>
+    <ProjectName>jiaodayLive</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') or !Exists('$(QtMsBuild)\qt.props')">
+    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />
+  </Target>
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt_defaults.props')">
+    <Import Project="$(QtMsBuild)\qt_defaults.props" />
+  </ImportGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\bin\32bit\</OutDir>
+    <IntDir>$(Configuration)\bin\32bit\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\bin\32bit\</OutDir>
+    <IntDir>$(Configuration)\bin\32bit\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <QtInstall>$(DefaultQtVersion)</QtInstall>
+    <QtModules>core;gui;multimedia;network;sql;svg;webchannel;webengine;webenginewidgets;widgets;xml</QtModules>
+  </PropertyGroup>
+  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <QtInstall>$(DefaultQtVersion)</QtInstall>
+    <QtModules>core;gui;multimedia;network;sql;svg;webchannel;webengine;webenginewidgets;widgets;xml</QtModules>
+  </PropertyGroup>
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt.props')">
+    <Import Project="$(QtMsBuild)\qt.props" />
+  </ImportGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <PreprocessorDefinitions>UNICODE;WIN32;WIN64;DL_OPENGL="libobs-opengl.dll";DL_D3D11="libobs-d3d11.dll";WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\boost\boost_1_77_0;.\UI;.\player\include;..\deps\blake2\src;..\deps\jansson\src;..\deps\w32-pthreads;..\deps\libcaption;.\obs;.\obs\win-update;.\obs\libobs;.\obs\obs-frontend-api;.\agora\deps\Agora\include;.\agora\src\Agora;.\agora\src\agora-plugin;.\agora\src\forms;.\agora\deps\libyuv\include;.\agora\src\jiaoday-agora;.\Win32OpenSSL-1_1_1\include;GeneratedFiles\$(ConfigurationName);GeneratedFiles;.\Tasks;.\httpClient;.\libff;.\GeneratedFiles;.;.\GeneratedFiles\$(ConfigurationName);.\simple-mail;.\util\curl;.\util;.\sensetime;.\sensetime\include;.\sensetime\external\include;.\sensetime\external\libs\windows-x86;C:\opencv2.4.11\build\include;C:\opencv2.4.11\build\include\opencv;.\baseTool;.\msgPack;.\WebEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Disabled</Optimization>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName).pch</PrecompiledHeaderOutputFile>
+      <ForcedIncludeFiles>%(ForcedIncludeFiles)</ForcedIncludeFiles>
+      <DisableSpecificWarnings>4819</DisableSpecificWarnings>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <OutputFile>$(OutDir)\$(ProjectName).exe</OutputFile>
+      <AdditionalLibraryDirectories>.\Win32OpenSSL-1_1_1\lib;.\lib\$(Configuration);.\sensetime\libs\windows-x86;.\sensetime\external\libs\windows-x86;C:\boost\boost_1_77_0\bin\vc142\lib;.\agora\deps\Agora\x86;.\agora\deps\libyuv\x86;.\player\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>winmm.lib;psapi.lib;yuv.lib;swscale.lib;swresample.lib;agora_rtc_sdk.lib;w32-pthreads.lib;libssl.lib;libcrypto.lib;ssleay32.lib;libeay32.lib;components.lib;frontend-tools.lib;obs-frontend-api.lib;libcurl.lib;crypt32.lib;avcodec.lib;avutil.lib;avformat.lib;blake2.lib;jansson_d.lib;DXGI.lib;alibabacloud-oss-cpp-sdk.lib;SimpleMail2Qt5.lib;gl3w.lib;st_mobile.lib;glfw3.lib;caption.lib;obs.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_videostab2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_ts2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_superres2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_stitching2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_contrib2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_nonfree2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_ocl2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_gpu2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_photo2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_objdetect2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_legacy2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_video2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_ml2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_calib3d2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_features2d2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_highgui2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_imgproc2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_flann2411d.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_core2411d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions>/SAFESEH:NO %(AdditionalOptions)</AdditionalOptions>
+      <IgnoreSpecificDefaultLibraries>
+      </IgnoreSpecificDefaultLibraries>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+    </Link>
+    <QtMoc>
+      <ExecutionDescription>Moc'ing %(Identity)...</ExecutionDescription>
+      <ForceInclude>
+      </ForceInclude>
+      <DynamicSource>output</DynamicSource>
+      <QtMocDir>.\GeneratedFiles\$(ConfigurationName)</QtMocDir>
+      <QtMocFileName>moc_%(Filename).cpp</QtMocFileName>
+      <PrependInclude>stdafx.h</PrependInclude>
+    </QtMoc>
+    <QtUic>
+      <ExecutionDescription>Uic'ing %(Identity)...</ExecutionDescription>
+      <QtUicDir>.\GeneratedFiles</QtUicDir>
+      <QtUicFileName>ui_%(Filename).h</QtUicFileName>
+    </QtUic>
+    <QtRcc>
+      <ExecutionDescription>Rcc'ing %(Identity)...</ExecutionDescription>
+      <QtRccDir>.\GeneratedFiles</QtRccDir>
+      <QtRccFileName>qrc_%(Filename).cpp</QtRccFileName>
+    </QtRcc>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <PreprocessorDefinitions>UNICODE;WIN32;WIN64;QT_NO_DEBUG;NDEBUG;DL_OPENGL="libobs-opengl.dll";DL_D3D11="libobs-d3d11.dll";WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\boost\boost_1_77_0;.\UI;.\player\include;..\deps\blake2\src;..\deps\jansson\src;..\deps\w32-pthreads;..\deps\libcaption;.\obs;.\obs\win-update;.\obs\libobs;.\obs\obs-frontend-api;.\agora\deps\Agora\include;.\agora\src\Agora;.\agora\src\agora-plugin;.\agora\src\forms;.\agora\deps\libyuv\include;.\agora\src\jiaoday-agora;.\Win32OpenSSL-1_1_1\include;GeneratedFiles\$(ConfigurationName);GeneratedFiles;.\Tasks;.\httpClient;.\libff;.\GeneratedFiles;.;.\GeneratedFiles\$(ConfigurationName);.\simple-mail;.\util\curl;.\util;.\sensetime;.\sensetime\include;.\sensetime\external\include;.\sensetime\external\libs\windows-x86;C:\opencv2.4.11\build\include;C:\opencv2.4.11\build\include\opencv;.\baseTool;.\msgPack;.\WebEngine;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)$(TargetName).pch</PrecompiledHeaderOutputFile>
+      <Optimization>Disabled</Optimization>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <DisableSpecificWarnings>4819</DisableSpecificWarnings>
+      <ForcedIncludeFiles>%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <OutputFile>$(OutDir)\$(ProjectName).exe</OutputFile>
+      <AdditionalLibraryDirectories>.\Win32OpenSSL-1_1_1\lib;.\lib\$(Configuration);.\sensetime\libs\windows-x86;.\sensetime\external\libs\windows-x86;C:\boost\boost_1_77_0\bin\vc142\lib;.\agora\deps\Agora\x86;.\agora\deps\libyuv\x86;.\player\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>winmm.lib;psapi.lib;yuv.lib;swscale.lib;swresample.lib;agora_rtc_sdk.lib;w32-pthreads.lib;libssl.lib;libcrypto.lib;ssleay32.lib;libeay32.lib;components.lib;frontend-tools.lib;obs-frontend-api.lib;libcurl.lib;crypt32.lib;avcodec.lib;avutil.lib;avformat.lib;blake2.lib;jansson.lib;DXGI.lib;alibabacloud-oss-cpp-sdk.lib;SimpleMail2Qt5.lib;gl3w.lib;st_mobile.lib;glfw3.lib;caption.lib;obs.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_videostab2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_ts2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_superres2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_stitching2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_contrib2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_nonfree2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_ocl2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_gpu2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_photo2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_objdetect2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_legacy2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_video2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_ml2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_calib3d2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_features2d2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_highgui2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_imgproc2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_flann2411.lib;C:\opencv2.4.11\build\x86\vc12\lib\opencv_core2411.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions>/SAFESEH:NO %(AdditionalOptions)</AdditionalOptions>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+    </Link>
+    <QtMoc>
+      <ExecutionDescription>Moc'ing %(Identity)...</ExecutionDescription>
+      <ForceInclude>
+      </ForceInclude>
+      <DynamicSource>output</DynamicSource>
+      <QtMocDir>.\GeneratedFiles\$(ConfigurationName)</QtMocDir>
+      <QtMocFileName>moc_%(Filename).cpp</QtMocFileName>
+      <PrependInclude>stdafx.h</PrependInclude>
+    </QtMoc>
+    <QtUic>
+      <ExecutionDescription>Uic'ing %(Identity)...</ExecutionDescription>
+      <QtUicDir>.\GeneratedFiles</QtUicDir>
+      <QtUicFileName>ui_%(Filename).h</QtUicFileName>
+    </QtUic>
+    <QtRcc>
+      <ExecutionDescription>Rcc'ing %(Identity)...</ExecutionDescription>
+      <QtRccDir>.\GeneratedFiles</QtRccDir>
+      <QtRccFileName>qrc_%(Filename).cpp</QtRccFileName>
+    </QtRcc>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="agora\src\agora-plugin\agora-output.cpp" />
+    <ClCompile Include="agora\src\agora-plugin\agora-pcm-encoder.cpp" />
+    <ClCompile Include="agora\src\Agora\agorartcengine.cpp" />
+    <ClCompile Include="agora\src\forms\window-agora-main.cpp" />
+    <ClCompile Include="agora\src\forms\window-agora-settings.cpp" />
+    <ClCompile Include="agora\src\jiaoday-agora\jiaoday_agora.cpp" />
+    <ClCompile Include="baseTool\AppInitializer.cpp" />
+    <ClCompile Include="baseTool\CameraCacheJson.cpp" />
+    <ClCompile Include="baseTool\CommonFunc.cpp" />
+    <ClCompile Include="baseTool\DataPathManager.cpp" />
+    <ClCompile Include="baseTool\EncodeUtil.cpp" />
+    <ClCompile Include="baseTool\GlobalSignal.cpp" />
+    <ClCompile Include="baseTool\SourceIniJson.cpp" />
+    <ClCompile Include="baseTool\SourceIniXML.cpp" />
+    <ClCompile Include="baseTool\UserConfig.cpp" />
+    <ClCompile Include="httpClient\CHttpRequestController.cpp" />
+    <ClCompile Include="httpClient\CProtocolData.cpp" />
+    <ClCompile Include="httpClient\http_client.cpp" />
+    <ClCompile Include="obs\win-update\update-window.cpp" />
+    <ClCompile Include="obs\win-update\win-update-helpers.cpp" />
+    <ClCompile Include="obs\win-update\win-update.cpp" />
+    <ClCompile Include="Tasks\CHttpRequestThread.cpp" />
+    <ClCompile Include="Tasks\CWebSocket.cpp" />
+    <ClCompile Include="Tasks\ThreadBase.cpp" />
+    <ClCompile Include="UI\AddCameraSourceDlg.cpp" />
+    <ClCompile Include="UI\AddCaptureSourceDlg.cpp" />
+    <ClCompile Include="UI\AddFullScreenSourceDlg.cpp" />
+    <ClCompile Include="UI\AddImageSourceDlg.cpp" />
+    <ClCompile Include="UI\AddLiveSourceDlg.cpp" />
+    <ClCompile Include="UI\AddMediaSourceDlg.cpp" />
+    <ClCompile Include="UI\AddTextSourceDlg.cpp" />
+    <ClCompile Include="UI\adv-audio-control.cpp" />
+    <ClCompile Include="UI\api-interface.cpp" />
+    <ClCompile Include="UI\audio-encoders.cpp" />
+    <ClCompile Include="UI\AudioControlWindow.cpp" />
+    <ClCompile Include="UI\auth-base.cpp" />
+    <ClCompile Include="UI\BarrageAssistantDlg.cpp" />
+    <ClCompile Include="UI\BarrageStatisticsAgent.cpp" />
+    <ClCompile Include="UI\BroadcastReminderDlg.cpp" />
+    <ClCompile Include="UI\CAccountLoginWidget.cpp" />
+    <ClCompile Include="UI\CaptureViewDlg.cpp" />
+    <ClCompile Include="UI\CAudioSourceProcess.cpp" />
+    <ClCompile Include="UI\CBasketballSW.cpp" />
+    <ClCompile Include="UI\CCompetitionButton.cpp" />
+    <ClCompile Include="UI\CCustomButton.cpp" />
+    <ClCompile Include="UI\CCustomButtonGroup.cpp" />
+    <ClCompile Include="UI\CCustomCentralWidget.cpp" />
+    <ClCompile Include="UI\CCustomHeadBar.cpp" />
+    <ClCompile Include="UI\CCustomMainWindow.cpp" />
+    <ClCompile Include="UI\CCustomProgressbar.cpp" />
+    <ClCompile Include="UI\CCustomShadowFrame.cpp" />
+    <ClCompile Include="UI\CCustomTextEdit.cpp" />
+    <ClCompile Include="UI\CDisplayUserInfoWidget.cpp" />
+    <ClCompile Include="UI\CFootballSW.cpp" />
+    <ClCompile Include="UI\CheckBox.cpp" />
+    <ClCompile Include="UI\CInfoDlg.cpp" />
+    <ClCompile Include="UI\CjiaodayLiveWindow.cpp" />
+    <ClCompile Include="UI\CjiaodayMainWidget.cpp" />
+    <ClCompile Include="UI\CLiveContentSelectionDlg.cpp" />
+    <ClCompile Include="UI\CLiveContentSelectPromptDlg.cpp" />
+    <ClCompile Include="UI\CLiveScheduleWidget.cpp" />
+    <ClCompile Include="UI\CLoginDlg.cpp" />
+    <ClCompile Include="UI\combobox-ignorewheel.cpp" />
+    <ClCompile Include="UI\CPhoneLoginWidget.cpp" />
+    <ClCompile Include="UI\CPromptDlg.cpp" />
+    <ClCompile Include="UI\crash-report.cpp" />
+    <ClCompile Include="UI\CScaleSize.cpp" />
+    <ClCompile Include="UI\CSynthesisSW.cpp" />
+    <ClCompile Include="UI\CUniversalPromptDlg.cpp" />
+    <ClCompile Include="UI\CUniversalSW.cpp" />
+    <ClCompile Include="UI\CustomArrowWgt.cpp" />
+    <ClCompile Include="UI\CustomLiveToolButton.cpp" />
+    <ClCompile Include="UI\CustomLoopAction.cpp" />
+    <ClCompile Include="UI\CustomLoopButton.cpp" />
+    <ClCompile Include="UI\CustomMaterialButton.cpp" />
+    <ClCompile Include="UI\CustomSoundEffectBtn.cpp" />
+    <ClCompile Include="UI\CustomUnderLineButton.cpp" />
+    <ClCompile Include="UI\CWaterMark.cpp" />
+    <ClCompile Include="UI\double-slider.cpp" />
+    <ClCompile Include="UI\ExitAppTipsDlg.cpp" />
+    <ClCompile Include="UI\FeedbackDlg.cpp" />
+    <ClCompile Include="UI\ff-util.c" />
+    <ClCompile Include="UI\focus-list.cpp" />
+    <ClCompile Include="UI\ForbiddenDelegate.cpp" />
+    <ClCompile Include="UI\ForbiddenRecordTableModel.cpp" />
+    <ClCompile Include="UI\ForbiddenRecordTableView.cpp" />
+    <ClCompile Include="UI\FramelessHelper.cpp" />
+    <ClCompile Include="UI\FriendListDlg.cpp" />
+    <ClCompile Include="UI\GroupChatSettingsDlg.cpp" />
+    <ClCompile Include="UI\horizontal-scroll-area.cpp" />
+    <ClCompile Include="UI\hotkey-edit.cpp" />
+    <ClCompile Include="UI\HotKeyInputLineEdit.cpp" />
+    <ClCompile Include="UI\item-widget-helpers.cpp" />
+    <ClCompile Include="UI\jiaodayLiveAboutDlg.cpp" />
+    <ClCompile Include="UI\jiaodayPayConfirmDlg.cpp" />
+    <ClCompile Include="UI\LiveBattleDlg.cpp" />
+    <ClCompile Include="UI\LiveToolListWidget.cpp" />
+    <ClCompile Include="UI\locked-checkbox.cpp" />
+    <ClCompile Include="UI\MaterialListWidget.cpp" />
+    <ClCompile Include="UI\menu-button.cpp" />
+    <ClCompile Include="UI\obs-app.cpp" />
+    <ClCompile Include="UI\obs-platform-windows.cpp" />
+    <ClCompile Include="UI\OffcastStatisticsDlg.cpp" />
+    <ClCompile Include="UI\OpacityButton.cpp" />
+    <ClCompile Include="UI\PkInvate.cpp" />
+    <ClCompile Include="UI\PlayMediaLitItem.cpp" />
+    <ClCompile Include="UI\properties-view.cpp" />
+    <ClCompile Include="UI\qt-display.cpp" />
+    <ClCompile Include="UI\qt-wrappers.cpp" />
+    <ClCompile Include="UI\RedEnvelopeDlg.cpp" />
+    <ClCompile Include="UI\remote-text.cpp" />
+    <ClCompile Include="UI\RoomManageAssistantDlg.cpp" />
+    <ClCompile Include="UI\RoomManageDelegate.cpp" />
+    <ClCompile Include="UI\RoomManageTableModel.cpp" />
+    <ClCompile Include="UI\RoomManageTableView.cpp" />
+    <ClCompile Include="UI\ScreenCaptureDlg.cpp" />
+    <ClCompile Include="UI\ScrollTextComponent.cpp" />
+    <ClCompile Include="UI\SettingsIniDlg.cpp" />
+    <ClCompile Include="UI\slider-absoluteset-style.cpp" />
+    <ClCompile Include="UI\slider-ignorewheel.cpp" />
+    <ClCompile Include="UI\source-label.cpp" />
+    <ClCompile Include="UI\source-list-widget.cpp" />
+    <ClCompile Include="UI\source-tree.cpp" />
+    <ClCompile Include="UI\spinbox-ignorewheel.cpp" />
+    <ClCompile Include="UI\stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="UI\SystemSettingsDlg.cpp" />
+    <ClCompile Include="UI\TestWeb.cpp" />
+    <ClCompile Include="UI\TextTemplateCom.cpp" />
+    <ClCompile Include="UI\ThreadManager.cpp" />
+    <ClCompile Include="UI\TipsDlg.cpp" />
+    <ClCompile Include="UI\UpdateTipsDlg.cpp" />
+    <ClCompile Include="UI\UploadImgComponent.cpp" />
+    <ClCompile Include="UI\vertical-scroll-area.cpp" />
+    <ClCompile Include="UI\visibility-checkbox.cpp" />
+    <ClCompile Include="UI\visibility-item-widget.cpp" />
+    <ClCompile Include="UI\visibility-pushbutton.cpp" />
+    <ClCompile Include="UI\volume-control.cpp" />
+    <ClCompile Include="UI\window-basic-about.cpp" />
+    <ClCompile Include="UI\window-basic-adv-audio.cpp" />
+    <ClCompile Include="UI\window-basic-auto-config-test.cpp" />
+    <ClCompile Include="UI\window-basic-auto-config.cpp" />
+    <ClCompile Include="UI\window-basic-filters.cpp" />
+    <ClCompile Include="UI\window-basic-interaction.cpp" />
+    <ClCompile Include="UI\window-basic-main-browser.cpp" />
+    <ClCompile Include="UI\window-basic-main-dropfiles.cpp" />
+    <ClCompile Include="UI\window-basic-main-outputs.cpp" />
+    <ClCompile Include="UI\window-basic-main-profiles.cpp" />
+    <ClCompile Include="UI\window-basic-main-scene-collections.cpp" />
+    <ClCompile Include="UI\window-basic-main-transitions.cpp" />
+    <ClCompile Include="UI\window-basic-main.cpp" />
+    <ClCompile Include="UI\window-basic-preview.cpp" />
+    <ClCompile Include="UI\window-basic-properties.cpp" />
+    <ClCompile Include="UI\window-basic-settings-stream.cpp" />
+    <ClCompile Include="UI\window-basic-settings.cpp" />
+    <ClCompile Include="UI\window-basic-source-select.cpp" />
+    <ClCompile Include="UI\window-basic-stats.cpp" />
+    <ClCompile Include="UI\window-basic-status-bar.cpp" />
+    <ClCompile Include="UI\window-basic-transform.cpp" />
+    <ClCompile Include="UI\window-dock.cpp" />
+    <ClCompile Include="UI\window-log-reply.cpp" />
+    <ClCompile Include="UI\window-namedialog.cpp" />
+    <ClCompile Include="UI\window-projector.cpp" />
+    <ClCompile Include="UI\window-remux.cpp" />
+    <ClCompile Include="util\bmem.c" />
+    <ClCompile Include="util\json11\json11.cpp" />
+    <ClCompile Include="util\md5.cpp" />
+    <ClCompile Include="util\platform-windows.c" />
+    <ClCompile Include="WebEngine\webtransport.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="UI\FriendListDlg.h" />
+    <QtMoc Include="agora\src\jiaoday-agora\jiaoday_agora.h" />
+    <QtMoc Include="UI\CaptureViewDlg.h" />
+    <QtMoc Include="UI\CCustomProgressbar.h" />
+    <QtMoc Include="UI\PkInvate.h" />
+    <ClInclude Include="util\platform.h" />
+    <QtMoc Include="WebEngine\webtransport.h" />
+    <QtMoc Include="Tasks\CWebSocket.h" />
+    <ClInclude Include="agora\deps\Agora\include\AgoraBase.h" />
+    <ClInclude Include="agora\deps\Agora\include\IAgoraLog.h" />
+    <ClInclude Include="agora\deps\Agora\include\IAgoraMediaEngine.h" />
+    <ClInclude Include="agora\deps\Agora\include\IAgoraRtcChannel.h" />
+    <ClInclude Include="agora\deps\Agora\include\IAgoraRtcEngine.h" />
+    <ClInclude Include="agora\deps\Agora\include\IAgoraService.h" />
+    <QtMoc Include="agora\src\forms\window-agora-main.hpp" />
+    <QtMoc Include="agora\src\forms\window-agora-settings.hpp" />
+    <QtMoc Include="agora\src\Agora\agorartcengine.hpp" />
+    <ClInclude Include="obs\libobs\audio-monitoring\win32\wasapi-output.h" />
+    <ClInclude Include="obs\libobs\media-io\audio-io.h" />
+    <ClInclude Include="obs\libobs\media-io\audio-math.h" />
+    <ClInclude Include="obs\libobs\media-io\audio-resampler.h" />
+    <ClInclude Include="obs\libobs\media-io\format-conversion.h" />
+    <ClInclude Include="obs\libobs\media-io\frame-rate.h" />
+    <ClInclude Include="obs\libobs\media-io\media-io-defs.h" />
+    <ClInclude Include="obs\libobs\media-io\media-remux.h" />
+    <ClInclude Include="obs\libobs\media-io\video-frame.h" />
+    <ClInclude Include="obs\libobs\media-io\video-io.h" />
+    <ClInclude Include="obs\libobs\media-io\video-scaler.h" />
+    <ClInclude Include="obs\libobs\obs-audio-controls.h" />
+    <ClInclude Include="obs\libobs\obs-avc.h" />
+    <ClInclude Include="obs\libobs\obs-config.h" />
+    <ClInclude Include="obs\libobs\obs-data.h" />
+    <ClInclude Include="obs\libobs\obs-defs.h" />
+    <ClInclude Include="obs\libobs\obs-encoder.h" />
+    <ClInclude Include="obs\libobs\obs-ffmpeg-compat.h" />
+    <ClInclude Include="obs\libobs\obs-hotkey.h" />
+    <ClInclude Include="obs\libobs\obs-hotkeys.h" />
+    <ClInclude Include="obs\libobs\obs-interaction.h" />
+    <ClInclude Include="obs\libobs\obs-internal.h" />
+    <ClInclude Include="obs\libobs\obs-missing-files.h" />
+    <ClInclude Include="obs\libobs\obs-module.h" />
+    <ClInclude Include="obs\libobs\obs-output.h" />
+    <ClInclude Include="obs\libobs\obs-properties.h" />
+    <ClInclude Include="obs\libobs\obs-scene.h" />
+    <ClInclude Include="obs\libobs\obs-service.h" />
+    <ClInclude Include="obs\libobs\obs-source.h" />
+    <ClInclude Include="obs\libobs\obs-ui.h" />
+    <ClInclude Include="obs\libobs\obs.h" />
+    <ClInclude Include="obs\libobs\obs.hpp" />
+    <ClInclude Include="Tasks\wsData.h" />
+    <QtMoc Include="baseTool\AppInitializer.h" />
+    <ClInclude Include="baseTool\CameraCacheJson.h" />
+    <ClInclude Include="baseTool\CDataCentre.h" />
+    <ClInclude Include="baseTool\CommonFunc.h" />
+    <ClInclude Include="baseTool\ConstData.h" />
+    <ClInclude Include="baseTool\DataPathManager.h" />
+    <ClInclude Include="baseTool\EncodeUtil.h" />
+    <ClInclude Include="baseTool\EnumData.h" />
+    <QtMoc Include="baseTool\GlobalSignal.h" />
+    <ClInclude Include="baseTool\SingletonTemplate.h" />
+    <ClInclude Include="baseTool\SourceIniJson.h" />
+    <ClInclude Include="baseTool\SourceIniXML.h" />
+    <ClInclude Include="baseTool\StructData.h" />
+    <QtMoc Include="baseTool\UserConfig.h" />
+    <QtMoc Include="httpClient\CHttpRequestController.h" />
+    <ClInclude Include="httpClient\CProtocolData.h" />
+    <ClInclude Include="httpClient\http_client.h" />
+    <QtMoc Include="obs\win-update\win-update.hpp" />
+    <QtMoc Include="obs\win-update\update-window.hpp" />
+    <ClInclude Include="obs\win-update\win-update-helpers.hpp" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Tasks\CHttpRequestThread.h" />
+    <ClInclude Include="Tasks\ThreadBase.h" />
+    <QtMoc Include="UI\AddCameraSourceDlg.h" />
+    <QtMoc Include="UI\AddCaptureSourceDlg.h" />
+    <QtMoc Include="UI\AddImageSourceDlg.h" />
+    <QtMoc Include="UI\AddLiveSourceDlg.h" />
+    <QtMoc Include="UI\AddTextSourceDlg.h" />
+    <QtMoc Include="UI\AddFullScreenSourceDlg.h" />
+    <QtMoc Include="UI\adv-audio-control.hpp" />
+    <QtMoc Include="UI\AddMediaSourceDlg.h" />
+    <ClInclude Include="UI\audio-encoders.hpp" />
+    <QtMoc Include="UI\AudioControlWindow.h" />
+    <ClInclude Include="UI\auth-base.hpp" />
+    <QtMoc Include="UI\BarrageAssistantDlg.h" />
+    <QtMoc Include="UI\BarrageStatisticsAgent.h" />
+    <QtMoc Include="UI\CAccountLoginWidget.h" />
+    <QtMoc Include="UI\CBasketballSW.h" />
+    <QtMoc Include="UI\CCompetitionButton.h" />
+    <QtMoc Include="UI\CDisplayUserInfoWidget.h" />
+    <QtMoc Include="UI\CFootballSW.h" />
+    <QtMoc Include="UI\BroadcastReminderDlg.h" />
+    <QtMoc Include="UI\CCustomHeadBar.h" />
+    <QtMoc Include="UI\balance-slider.hpp" />
+    <QtMoc Include="UI\CCustomButton.h" />
+    <QtMoc Include="UI\CCustomButtonGroup.h" />
+    <QtMoc Include="UI\CCustomCentralWidget.h" />
+    <QtMoc Include="UI\CCustomLabel.h" />
+    <QtMoc Include="UI\CCustomMainWindow.h" />
+    <ClInclude Include="UI\CCustomShadowFrame.h" />
+    <QtMoc Include="UI\CCustomTextEdit.h" />
+    <ClInclude Include="UI\CGeneralData.h" />
+    <QtMoc Include="UI\CheckBox.h" />
+    <QtMoc Include="UI\CInfoDlg.h" />
+    <QtMoc Include="UI\CLoginDlg.h" />
+    <QtMoc Include="UI\CPhoneLoginWidget.h" />
+    <QtMoc Include="UI\CjiaodayLiveWindow.h" />
+    <QtMoc Include="UI\CjiaodayMainWidget.h" />
+    <QtMoc Include="UI\clickable-label.hpp" />
+    <QtMoc Include="UI\CLiveContentSelectPromptDlg.h" />
+    <QtMoc Include="UI\CLiveScheduleWidget.h" />
+    <QtMoc Include="UI\combobox-ignorewheel.hpp" />
+    <QtMoc Include="UI\CPromptDlg.h" />
+    <QtMoc Include="UI\CLiveContentSelectionDlg.h" />
+    <ClInclude Include="UI\CPtr.h" />
+    <QtMoc Include="UI\crash-report.hpp" />
+    <QtMoc Include="UI\CScaleSize.h" />
+    <QtMoc Include="UI\CSynthesisSW.h" />
+    <QtMoc Include="UI\CTableViewImpl.h" />
+    <QtMoc Include="UI\CUniversalPromptDlg.h" />
+    <QtMoc Include="UI\CUniversalSW.h" />
+    <QtMoc Include="UI\CustomArrowWgt.h" />
+    <QtMoc Include="UI\CustomMaterialButton.h" />
+    <QtMoc Include="UI\CustomUnderLineButton.h" />
+    <QtMoc Include="UI\ExitAppTipsDlg.h" />
+    <QtMoc Include="UI\FeedbackDlg.h" />
+    <QtMoc Include="UI\FramelessHelper.h" />
+    <QtMoc Include="UI\ForbiddenDelegate.h" />
+    <QtMoc Include="UI\ForbiddenRecordTableView.h" />
+    <QtMoc Include="UI\ForbiddenRecordTableModel.h" />
+    <QtMoc Include="UI\HotKeyInputLineEdit.h" />
+    <QtMoc Include="UI\hotkey-edit.hpp" />
+    <QtMoc Include="UI\CWaterMark.h" />
+    <QtMoc Include="UI\CustomLiveToolButton.h" />
+    <QtMoc Include="UI\CustomLoopAction.h" />
+    <QtMoc Include="UI\CustomSoundEffectBtn.h" />
+    <QtMoc Include="UI\CustomLoopButton.h" />
+    <ClInclude Include="UI\display-helpers.hpp" />
+    <QtMoc Include="UI\double-slider.hpp" />
+    <QtMoc Include="UI\expand-checkbox.hpp" />
+    <ClInclude Include="UI\ff-util.h" />
+    <QtMoc Include="UI\focus-list.hpp" />
+    <QtMoc Include="UI\GroupChatSettingsDlg.h" />
+    <QtMoc Include="UI\horizontal-scroll-area.hpp" />
+    <ClInclude Include="UI\item-widget-helpers.hpp" />
+    <QtMoc Include="UI\jiaodayPayConfirmDlg.h" />
+    <QtMoc Include="UI\jiaodayLiveAboutDlg.h" />
+    <QtMoc Include="UI\LiveBattleDlg.h" />
+    <QtMoc Include="UI\LiveToolListWidget.h" />
+    <QtMoc Include="UI\locked-checkbox.hpp" />
+    <QtMoc Include="UI\MaterialListWidget.h" />
+    <QtMoc Include="UI\menu-button.hpp" />
+    <QtMoc Include="UI\mute-checkbox.hpp" />
+    <QtMoc Include="UI\OpacityButton.h" />
+    <ClInclude Include="UI\obf.h" />
+    <QtMoc Include="UI\obs-app.hpp" />
+    <QtMoc Include="UI\OffcastStatisticsDlg.h" />
+    <QtMoc Include="UI\RedEnvelopeDlg.h" />
+    <QtMoc Include="UI\ScreenCaptureDlg.h" />
+    <QtMoc Include="UI\ScrollTextComponent.h" />
+    <QtMoc Include="UI\RoomManageDelegate.h" />
+    <QtMoc Include="UI\RoomManageAssistantDlg.h" />
+    <QtMoc Include="UI\RoomManageTableView.h" />
+    <QtMoc Include="UI\RoomManageTableModel.h" />
+    <QtMoc Include="UI\SettingsIniDlg.h" />
+    <ClInclude Include="UI\platform.hpp" />
+    <QtMoc Include="UI\PlayMediaLitItem.h" />
+    <QtMoc Include="UI\properties-view.hpp" />
+    <QtMoc Include="UI\properties-view.moc.hpp" />
+    <QtMoc Include="UI\qt-display.hpp" />
+    <ClInclude Include="UI\qt-wrappers.hpp" />
+    <QtMoc Include="UI\remote-text.hpp" />
+    <QtMoc Include="UI\SystemSettingsDlg.h" />
+    <QtMoc Include="UI\TextTemplateCom.h" />
+    <QtMoc Include="UI\ThreadManager.h" />
+    <QtMoc Include="UI\TipsDlg.h" />
+    <QtMoc Include="UI\UploadImgComponent.h" />
+    <QtMoc Include="UI\UpdateTipsDlg.h" />
+    <ClInclude Include="UI\slider-absoluteset-style.hpp" />
+    <QtMoc Include="UI\slider-ignorewheel.hpp" />
+    <QtMoc Include="UI\source-label.hpp" />
+    <QtMoc Include="UI\source-list-widget.hpp" />
+    <QtMoc Include="UI\source-tree.hpp" />
+    <QtMoc Include="UI\spinbox-ignorewheel.hpp" />
+    <ClInclude Include="UI\stdafx.h" />
+    <QtMoc Include="UI\TestWeb.h" />
+    <ClInclude Include="UI\ui-config.h" />
+    <QtMoc Include="UI\vertical-scroll-area.hpp" />
+    <QtMoc Include="UI\visibility-checkbox.hpp" />
+    <QtMoc Include="UI\visibility-item-widget.hpp" />
+    <QtMoc Include="UI\visibility-pushbutton.h" />
+    <QtMoc Include="UI\volume-control.hpp" />
+    <QtMoc Include="UI\window-basic-about.hpp" />
+    <QtMoc Include="UI\window-basic-adv-audio.hpp" />
+    <QtMoc Include="UI\window-basic-auto-config.hpp" />
+    <QtMoc Include="UI\window-basic-filters.hpp" />
+    <QtMoc Include="UI\window-basic-interaction.hpp" />
+    <QtMoc Include="UI\window-basic-main.hpp" />
+    <ClInclude Include="UI\window-basic-main-outputs.hpp" />
+    <QtMoc Include="UI\window-basic-preview.hpp" />
+    <QtMoc Include="UI\window-basic-properties.hpp" />
+    <QtMoc Include="UI\window-basic-settings.hpp" />
+    <QtMoc Include="UI\window-basic-source-select.hpp" />
+    <QtMoc Include="UI\window-basic-stats.hpp" />
+    <QtMoc Include="UI\window-basic-status-bar.hpp" />
+    <QtMoc Include="UI\window-basic-transform.hpp" />
+    <QtMoc Include="UI\window-dock.hpp" />
+    <QtMoc Include="UI\window-log-reply.hpp" />
+    <QtMoc Include="UI\window-main.hpp" />
+    <QtMoc Include="UI\window-namedialog.hpp" />
+    <QtMoc Include="UI\window-projector.hpp" />
+    <QtMoc Include="UI\window-remux.hpp" />
+    <ClInclude Include="util\bmem.h" />
+    <ClInclude Include="util\c99defs.h" />
+    <ClInclude Include="util\json11\json11.hpp" />
+    <ClInclude Include="util\md5.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="agora\src\forms\AgoraBasic.ui" />
+    <QtUic Include="agora\src\forms\AgoraSettings.ui" />
+    <QtUic Include="UI\forms\AddCameraSourceDlg.ui" />
+    <QtUic Include="UI\forms\AddCaptureSourceDlg.ui" />
+    <QtUic Include="UI\forms\AddFullScreenSourceDlg.ui" />
+    <QtUic Include="UI\forms\AddImageSourceDlg.ui" />
+    <QtUic Include="UI\forms\AddLiveSourceDlg.ui" />
+    <QtUic Include="UI\forms\AddMediaSourceDlg.ui" />
+    <QtUic Include="UI\forms\AddTextSourceDlg.ui" />
+    <QtUic Include="UI\forms\AudioControlWindow.ui" />
+    <QtUic Include="UI\forms\AutoConfigFinishPage.ui" />
+    <QtUic Include="UI\forms\AutoConfigStartPage.ui" />
+    <QtUic Include="UI\forms\AutoConfigStreamPage.ui" />
+    <QtUic Include="UI\forms\AutoConfigTestPage.ui" />
+    <QtUic Include="UI\forms\AutoConfigVideoPage.ui" />
+    <QtUic Include="UI\forms\BarrageAssistantDlg.ui" />
+    <QtUic Include="UI\forms\BroadcastReminderDlg.ui" />
+    <QtUic Include="UI\forms\CAccountLoginWidget.ui" />
+    <QtUic Include="UI\forms\CaptureViewDlg.ui" />
+    <QtUic Include="UI\forms\CBasketballSW.ui" />
+    <QtUic Include="UI\forms\CDisplayUserInfoWidget.ui" />
+    <QtUic Include="UI\forms\CFootballSW.ui" />
+    <QtUic Include="UI\forms\CInfoDlg.ui" />
+    <QtUic Include="UI\forms\CjiaodayLiveWindow.ui" />
+    <QtUic Include="UI\forms\CjiaodayMainWidget.ui" />
+    <QtUic Include="UI\forms\CLiveContentSelectionDlg.ui" />
+    <QtUic Include="UI\forms\CLiveContentSelectPromptDlg.ui" />
+    <QtUic Include="UI\forms\CLiveScheduleWidget.ui" />
+    <QtUic Include="UI\forms\CLoginDlg-bak.ui" />
+    <QtUic Include="UI\forms\CLoginDlg.ui" />
+    <QtUic Include="UI\forms\ColorSelect.ui" />
+    <QtUic Include="UI\forms\CPhoneLoginWidget.ui" />
+    <QtUic Include="UI\forms\CPromptDlg.ui" />
+    <QtUic Include="UI\forms\CSynthesisSW.ui" />
+    <QtUic Include="UI\forms\CUniversalPromptDlg.ui" />
+    <QtUic Include="UI\forms\CUniversalSW.ui" />
+    <QtUic Include="UI\forms\CustomLoopButton.ui" />
+    <QtUic Include="UI\forms\CustomUnderLineButton.ui" />
+    <QtUic Include="UI\forms\DialogButtonBottom.ui" />
+    <QtUic Include="UI\forms\ExitAppTipsDlg.ui" />
+    <QtUic Include="UI\forms\FeedbackDlg.ui" />
+    <QtUic Include="UI\forms\FriendListDlg.ui" />
+    <QtUic Include="UI\forms\GroupChatSettingsDlg.ui" />
+    <QtUic Include="UI\forms\jiaodayLiveAboutDlg.ui" />
+    <QtUic Include="UI\forms\jiaodayPayConfirmDlg.ui" />
+    <QtUic Include="UI\forms\LayoutAndDisplay.ui" />
+    <QtUic Include="UI\forms\LiveBattleDlg.ui" />
+    <QtUic Include="UI\forms\NameDialog.ui" />
+    <QtUic Include="UI\forms\OBSAbout.ui" />
+    <QtUic Include="UI\forms\OBSBasic-bak.ui" />
+    <QtUic Include="UI\forms\OBSBasic.ui" />
+    <QtUic Include="UI\forms\OBSBasicFilters.ui" />
+    <QtUic Include="UI\forms\OBSBasicInteraction.ui" />
+    <QtUic Include="UI\forms\OBSBasicSettings.ui" />
+    <QtUic Include="UI\forms\OBSBasicSourceSelect.ui" />
+    <QtUic Include="UI\forms\OBSBasicTransform.ui" />
+    <QtUic Include="UI\forms\OBSLogReply.ui" />
+    <QtUic Include="UI\forms\OBSRemux.ui" />
+    <QtUic Include="UI\forms\OBSUpdate.ui" />
+    <QtUic Include="UI\forms\OffcastStatisticsDlg.ui" />
+    <QtUic Include="UI\forms\PkInvate.ui" />
+    <QtUic Include="UI\forms\PlayMediaLitItem.ui" />
+    <QtUic Include="UI\forms\RedEnvelopeDlg.ui" />
+    <QtUic Include="UI\forms\RoomManageAssistantDlg.ui" />
+    <QtUic Include="UI\forms\SettingsIniDlg.ui" />
+    <QtUic Include="UI\forms\SystemSettingsDlg.ui" />
+    <QtUic Include="UI\forms\TestWeb.ui" />
+    <QtUic Include="UI\forms\TipsDlg.ui" />
+    <QtUic Include="UI\forms\UpdateTipsDlg.ui" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="obs.qrc" />
+    <QtRcc Include="jiaodayLive.qrc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="jiaodayLive.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="jiaodayLive.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="obs\libobs\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="obs\libobs\libobs.pc.in" />
+    <None Include="obs\libobs\LibObsConfig.cmake.in" />
+    <None Include="obs\libobs\LibObsConfigVersion.cmake.in" />
+    <None Include="obs\libobs\obs-cocoa.m" />
+    <None Include="obs\libobs\obsconfig.h.in" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">
+    <Import Project="$(QtMsBuild)\qt.targets" />
+  </ImportGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

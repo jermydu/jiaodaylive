@@ -1,0 +1,1515 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{71ED8ED8-ACB9-4CE9-BBE1-E00B30144E11}</UniqueIdentifier>
+      <Extensions>moc;h;cpp</Extensions>
+      <SourceControlFiles>False</SourceControlFiles>
+    </Filter>
+    <Filter Include="Utils">
+      <UniqueIdentifier>{651f5765-72fc-49b0-bda6-618f7dea484a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Generated Files\Debug">
+      <UniqueIdentifier>{ee41ead4-d8f2-4fc2-8a61-7892c72550de}</UniqueIdentifier>
+      <Extensions>cpp;moc</Extensions>
+      <SourceControlFiles>False</SourceControlFiles>
+    </Filter>
+    <Filter Include="Generated Files\Release">
+      <UniqueIdentifier>{3b141d54-6a7b-4a64-9fb9-f18ee90f5986}</UniqueIdentifier>
+      <Extensions>cpp;moc</Extensions>
+      <SourceControlFiles>False</SourceControlFiles>
+    </Filter>
+    <Filter Include="httpClient">
+      <UniqueIdentifier>{33afa01e-f7f2-45d8-9cd4-1fcf7243c53b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tasks">
+      <UniqueIdentifier>{2fcc7099-c1bc-4a28-ba5f-d5d63681dc8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="baseTool">
+      <UniqueIdentifier>{a892a7ca-9cae-4f29-8517-d3804c2ac834}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{b4954743-99eb-4c85-8565-e959ae86fb2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms">
+      <UniqueIdentifier>{ba1fa9bd-5659-4afc-b3ed-38053b11c093}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\System Settings">
+      <UniqueIdentifier>{4524248d-d069-4ae8-85b0-aad65d5eb8d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\Red envelope">
+      <UniqueIdentifier>{568ce4bd-691b-4251-8574-20c0650fd330}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\RoomManage assistant">
+      <UniqueIdentifier>{c00491da-26e7-4fa6-a4df-babc3d759db1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\Common component">
+      <UniqueIdentifier>{df3c6798-7400-4a3f-ba68-6d391765c752}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\Barrage assistant">
+      <UniqueIdentifier>{ab939f87-e898-4391-bb8a-a17bb673c9b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\Login">
+      <UniqueIdentifier>{05cff174-d2ea-426d-8dfa-0443e70fbcc1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\Obs window">
+      <UniqueIdentifier>{05ea55ad-c2e2-4e39-83d1-559d307e4c3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\Live battle">
+      <UniqueIdentifier>{3218110c-c2b1-41b0-ab40-1e6b3fe6d28c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="agora">
+      <UniqueIdentifier>{5c96ac44-8c7b-465a-8d94-fcb4db8435de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="agora\deps">
+      <UniqueIdentifier>{458d3892-6e7b-44fc-8f76-a8f010b11976}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="agora\src">
+      <UniqueIdentifier>{23ce5c1b-2499-48ca-91d9-4dc0a638b8bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="libobs">
+      <UniqueIdentifier>{c748f9d9-8a26-4cdf-a162-55a935def3a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="libobs\media-io">
+      <UniqueIdentifier>{ad2e7ce6-79b2-4835-a608-96b02fb99030}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="libobs\audio-monitoring">
+      <UniqueIdentifier>{d6ab1862-0ac5-45e9-bf7a-9452125b21ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="WebEngine">
+      <UniqueIdentifier>{8ae7b0d5-dc5e-4d49-bc9e-feaafd5368a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+      <ParseFiles>true</ParseFiles>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+      <ParseFiles>true</ParseFiles>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+      <ParseFiles>true</ParseFiles>
+    </Filter>
+    <Filter Include="agora\jiaoday-agora">
+      <UniqueIdentifier>{4a7b8172-002d-46b4-9cb3-4b16a707e3f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\forms\AddSource">
+      <UniqueIdentifier>{794a00ae-1a9f-4402-a262-d9e80094a30f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Tasks\ThreadBase.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="Tasks\CHttpRequestThread.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="httpClient\CProtocolData.cpp">
+      <Filter>httpClient</Filter>
+    </ClCompile>
+    <ClCompile Include="httpClient\CHttpRequestController.cpp">
+      <Filter>httpClient</Filter>
+    </ClCompile>
+    <ClCompile Include="httpClient\http_client.cpp">
+      <Filter>httpClient</Filter>
+    </ClCompile>
+    <ClCompile Include="util\md5.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="util\bmem.c">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\AppInitializer.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\CameraCacheJson.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\CommonFunc.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\DataPathManager.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\EncodeUtil.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\GlobalSignal.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\SourceIniJson.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\SourceIniXML.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="baseTool\UserConfig.cpp">
+      <Filter>baseTool</Filter>
+    </ClCompile>
+    <ClCompile Include="util\json11\json11.cpp">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\audio-encoders.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\auth-base.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\item-widget-helpers.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\TextTemplateCom.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\BarrageAssistantDlg.cpp">
+      <Filter>UI\forms\Barrage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\BarrageStatisticsAgent.cpp">
+      <Filter>UI\forms\Barrage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CustomMaterialButton.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CustomUnderLineButton.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\FramelessHelper.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\HotKeyInputLineEdit.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\OpacityButton.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ScreenCaptureDlg.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ScrollTextComponent.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ThreadManager.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\TipsDlg.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\UploadImgComponent.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CAccountLoginWidget.cpp">
+      <Filter>UI\forms\Login</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CLoginDlg.cpp">
+      <Filter>UI\forms\Login</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CPhoneLoginWidget.cpp">
+      <Filter>UI\forms\Login</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\jiaodayPayConfirmDlg.cpp">
+      <Filter>UI\forms\Red envelope</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\RedEnvelopeDlg.cpp">
+      <Filter>UI\forms\Red envelope</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ForbiddenDelegate.cpp">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ForbiddenRecordTableView.cpp">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ForbiddenRecordTableModel.cpp">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\RoomManageDelegate.cpp">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\RoomManageTableModel.cpp">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\RoomManageTableView.cpp">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\RoomManageAssistantDlg.cpp">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ExitAppTipsDlg.cpp">
+      <Filter>UI\forms\System Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\FeedbackDlg.cpp">
+      <Filter>UI\forms\System Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\jiaodayLiveAboutDlg.cpp">
+      <Filter>UI\forms\System Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\SettingsIniDlg.cpp">
+      <Filter>UI\forms\System Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\SystemSettingsDlg.cpp">
+      <Filter>UI\forms\System Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\UpdateTipsDlg.cpp">
+      <Filter>UI\forms\System Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CAudioSourceProcess.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CBasketballSW.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCompetitionButton.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CDisplayUserInfoWidget.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CFootballSW.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CheckBox.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CInfoDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CjiaodayLiveWindow.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CjiaodayMainWidget.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CLiveContentSelectPromptDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CLiveScheduleWidget.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\combobox-ignorewheel.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CPromptDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\crash-report.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CScaleSize.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CSynthesisSW.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CUniversalPromptDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CUniversalSW.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\hotkey-edit.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CWaterMark.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\ff-util.c">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\focus-list.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\GroupChatSettingsDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\horizontal-scroll-area.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\LiveToolListWidget.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\MaterialListWidget.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\OffcastStatisticsDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\PlayMediaLitItem.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\source-list-widget.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\stdafx.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\TestWeb.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\obs-app.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\vertical-scroll-area.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\visibility-checkbox.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\visibility-item-widget.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\visibility-pushbutton.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\volume-control.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-about.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-adv-audio.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-auto-config.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-auto-config-test.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-filters.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-interaction.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-main.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-main-browser.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-main-dropfiles.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-main-outputs.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-main-profiles.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-main-scene-collections.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-main-transitions.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-preview.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-properties.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-settings.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-settings-stream.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-source-select.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-stats.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-status-bar.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-basic-transform.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-dock.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-log-reply.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-namedialog.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-projector.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\window-remux.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\slider-ignorewheel.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\slider-absoluteset-style.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\api-interface.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\double-slider.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\menu-button.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\locked-checkbox.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\spinbox-ignorewheel.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\source-tree.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\source-label.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\qt-display.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\properties-view.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\qt-wrappers.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\remote-text.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\adv-audio-control.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AudioControlWindow.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\BroadcastReminderDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CLiveContentSelectionDlg.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomShadowFrame.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomHeadBar.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomButton.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomButtonGroup.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomCentralWidget.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomMainWindow.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomTextEdit.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CustomArrowWgt.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CustomLiveToolButton.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CustomLoopAction.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CustomSoundEffectBtn.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CustomLoopButton.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="obs\win-update\update-window.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="obs\win-update\win-update.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="obs\win-update\win-update-helpers.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="Tasks\CWebSocket.cpp">
+      <Filter>Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\LiveBattleDlg.cpp">
+      <Filter>UI\forms\Live battle</Filter>
+    </ClCompile>
+    <ClCompile Include="agora\src\forms\window-agora-main.cpp">
+      <Filter>agora\src</Filter>
+    </ClCompile>
+    <ClCompile Include="agora\src\forms\window-agora-settings.cpp">
+      <Filter>agora\src</Filter>
+    </ClCompile>
+    <ClCompile Include="agora\src\agora-plugin\agora-output.cpp">
+      <Filter>agora\src</Filter>
+    </ClCompile>
+    <ClCompile Include="agora\src\agora-plugin\agora-pcm-encoder.cpp">
+      <Filter>agora\src</Filter>
+    </ClCompile>
+    <ClCompile Include="agora\src\Agora\agorartcengine.cpp">
+      <Filter>agora\src</Filter>
+    </ClCompile>
+    <ClCompile Include="util\platform-windows.c">
+      <Filter>Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\obs-platform-windows.cpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClCompile>
+    <ClCompile Include="WebEngine\webtransport.cpp">
+      <Filter>WebEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\FriendListDlg.cpp">
+      <Filter>UI\forms\Live battle</Filter>
+    </ClCompile>
+    <ClCompile Include="agora\src\jiaoday-agora\jiaoday_agora.cpp">
+      <Filter>agora\jiaoday-agora</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CaptureViewDlg.cpp">
+      <Filter>UI\forms\Live battle</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\CCustomProgressbar.cpp">
+      <Filter>UI\forms\Common component</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\PkInvate.cpp">
+      <Filter>UI\forms\Live battle</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AddCameraSourceDlg.cpp">
+      <Filter>UI\forms\AddSource</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AddCaptureSourceDlg.cpp">
+      <Filter>UI\forms\AddSource</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AddFullScreenSourceDlg.cpp">
+      <Filter>UI\forms\AddSource</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AddImageSourceDlg.cpp">
+      <Filter>UI\forms\AddSource</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AddLiveSourceDlg.cpp">
+      <Filter>UI\forms\AddSource</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AddMediaSourceDlg.cpp">
+      <Filter>UI\forms\AddSource</Filter>
+    </ClCompile>
+    <ClCompile Include="UI\AddTextSourceDlg.cpp">
+      <Filter>UI\forms\AddSource</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="httpClient\http_client.h">
+      <Filter>httpClient</Filter>
+    </ClInclude>
+    <ClInclude Include="Tasks\ThreadBase.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="httpClient\CProtocolData.h">
+      <Filter>httpClient</Filter>
+    </ClInclude>
+    <ClInclude Include="util\md5.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Tasks\CHttpRequestThread.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="util\c99defs.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="util\bmem.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\CameraCacheJson.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\CommonFunc.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\ConstData.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\DataPathManager.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\EncodeUtil.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\EnumData.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\SourceIniJson.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\SourceIniXML.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\StructData.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\SingletonTemplate.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="util\json11\json11.hpp">
+      <Filter>Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\audio-encoders.hpp">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\auth-base.hpp">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\item-widget-helpers.hpp">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="baseTool\CDataCentre.h">
+      <Filter>baseTool</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="UI\CGeneralData.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\CPtr.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ff-util.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\stdafx.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\ui-config.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\obf.h">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\window-basic-main-outputs.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\slider-absoluteset-style.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\display-helpers.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\qt-wrappers.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\CCustomShadowFrame.h">
+      <Filter>UI\forms\Common component</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\win-update\win-update-helpers.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClInclude>
+    <ClInclude Include="Tasks\wsData.h">
+      <Filter>Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="agora\deps\Agora\include\AgoraBase.h">
+      <Filter>agora\deps</Filter>
+    </ClInclude>
+    <ClInclude Include="agora\deps\Agora\include\IAgoraLog.h">
+      <Filter>agora\deps</Filter>
+    </ClInclude>
+    <ClInclude Include="agora\deps\Agora\include\IAgoraMediaEngine.h">
+      <Filter>agora\deps</Filter>
+    </ClInclude>
+    <ClInclude Include="agora\deps\Agora\include\IAgoraRtcChannel.h">
+      <Filter>agora\deps</Filter>
+    </ClInclude>
+    <ClInclude Include="agora\deps\Agora\include\IAgoraRtcEngine.h">
+      <Filter>agora\deps</Filter>
+    </ClInclude>
+    <ClInclude Include="agora\deps\Agora\include\IAgoraService.h">
+      <Filter>agora\deps</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs.hpp">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-audio-controls.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-avc.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-config.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-data.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-defs.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-encoder.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-ffmpeg-compat.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-hotkey.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-hotkeys.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-interaction.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-internal.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-missing-files.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-module.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-output.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-properties.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-scene.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-service.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-source.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\obs-ui.h">
+      <Filter>libobs</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\audio-io.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\audio-math.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\audio-resampler.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\format-conversion.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\frame-rate.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\media-io-defs.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\media-remux.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\video-frame.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\video-io.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\media-io\video-scaler.h">
+      <Filter>libobs\media-io</Filter>
+    </ClInclude>
+    <ClInclude Include="obs\libobs\audio-monitoring\win32\wasapi-output.h">
+      <Filter>libobs\audio-monitoring</Filter>
+    </ClInclude>
+    <ClInclude Include="UI\platform.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </ClInclude>
+    <ClInclude Include="util\platform.h">
+      <Filter>Utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="httpClient\CHttpRequestController.h">
+      <Filter>httpClient</Filter>
+    </QtMoc>
+    <QtMoc Include="baseTool\AppInitializer.h">
+      <Filter>baseTool</Filter>
+    </QtMoc>
+    <QtMoc Include="baseTool\GlobalSignal.h">
+      <Filter>baseTool</Filter>
+    </QtMoc>
+    <QtMoc Include="baseTool\UserConfig.h">
+      <Filter>baseTool</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\TextTemplateCom.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\BarrageAssistantDlg.h">
+      <Filter>UI\forms\Barrage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\BarrageStatisticsAgent.h">
+      <Filter>UI\forms\Barrage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CustomUnderLineButton.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CustomMaterialButton.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\FramelessHelper.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\HotKeyInputLineEdit.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\OpacityButton.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\ScreenCaptureDlg.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\ScrollTextComponent.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\ThreadManager.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\TipsDlg.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\UploadImgComponent.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CAccountLoginWidget.h">
+      <Filter>UI\forms\Login</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CLoginDlg.h">
+      <Filter>UI\forms\Login</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CPhoneLoginWidget.h">
+      <Filter>UI\forms\Login</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\jiaodayPayConfirmDlg.h">
+      <Filter>UI\forms\Red envelope</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\RedEnvelopeDlg.h">
+      <Filter>UI\forms\Red envelope</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\ForbiddenDelegate.h">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\ForbiddenRecordTableView.h">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\ForbiddenRecordTableModel.h">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\RoomManageDelegate.h">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\RoomManageAssistantDlg.h">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\RoomManageTableView.h">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\RoomManageTableModel.h">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\ExitAppTipsDlg.h">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\FeedbackDlg.h">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\jiaodayLiveAboutDlg.h">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\SettingsIniDlg.h">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\SystemSettingsDlg.h">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\UpdateTipsDlg.h">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CBasketballSW.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCompetitionButton.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CDisplayUserInfoWidget.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CFootballSW.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CheckBox.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CInfoDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CjiaodayLiveWindow.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CjiaodayMainWidget.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\clickable-label.hpp">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CLiveContentSelectPromptDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CLiveScheduleWidget.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\combobox-ignorewheel.hpp">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CPromptDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\crash-report.hpp">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CScaleSize.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CSynthesisSW.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CTableViewImpl.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CUniversalPromptDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CUniversalSW.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\hotkey-edit.hpp">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CWaterMark.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\expand-checkbox.hpp">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\focus-list.hpp">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\GroupChatSettingsDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\horizontal-scroll-area.hpp">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\LiveToolListWidget.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\MaterialListWidget.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\OffcastStatisticsDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\PlayMediaLitItem.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\source-list-widget.hpp">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\TestWeb.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\obs-app.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\vertical-scroll-area.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\visibility-checkbox.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\visibility-item-widget.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\visibility-pushbutton.h">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\volume-control.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-about.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-adv-audio.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-auto-config.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-filters.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-interaction.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-main.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-preview.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-properties.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-settings.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-source-select.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-stats.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-status-bar.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-basic-transform.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-dock.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-log-reply.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-main.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-namedialog.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-projector.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\window-remux.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\slider-ignorewheel.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\double-slider.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\mute-checkbox.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\menu-button.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\locked-checkbox.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\spinbox-ignorewheel.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\source-tree.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\source-label.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\qt-display.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\properties-view.moc.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\properties-view.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\remote-text.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\adv-audio-control.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AudioControlWindow.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\BroadcastReminderDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CLiveContentSelectionDlg.h">
+      <Filter>UI</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomHeadBar.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\balance-slider.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomButton.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomButtonGroup.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomCentralWidget.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomLabel.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomMainWindow.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomTextEdit.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CustomArrowWgt.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CustomLiveToolButton.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CustomLoopAction.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CustomSoundEffectBtn.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CustomLoopButton.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="obs\win-update\win-update.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="obs\win-update\update-window.hpp">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\LiveBattleDlg.h">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtMoc>
+    <QtMoc Include="Tasks\CWebSocket.h">
+      <Filter>Tasks</Filter>
+    </QtMoc>
+    <QtMoc Include="agora\src\forms\window-agora-main.hpp">
+      <Filter>agora\src</Filter>
+    </QtMoc>
+    <QtMoc Include="agora\src\forms\window-agora-settings.hpp">
+      <Filter>agora\src</Filter>
+    </QtMoc>
+    <QtMoc Include="agora\src\Agora\agorartcengine.hpp">
+      <Filter>agora\src</Filter>
+    </QtMoc>
+    <QtMoc Include="WebEngine\webtransport.h">
+      <Filter>WebEngine</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\FriendListDlg.h">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CaptureViewDlg.h">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\CCustomProgressbar.h">
+      <Filter>UI\forms\Common component</Filter>
+    </QtMoc>
+    <QtMoc Include="agora\src\jiaoday-agora\jiaoday_agora.h">
+      <Filter>agora\jiaoday-agora</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\PkInvate.h">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AddCameraSourceDlg.h">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AddCaptureSourceDlg.h">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AddFullScreenSourceDlg.h">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AddImageSourceDlg.h">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AddLiveSourceDlg.h">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AddMediaSourceDlg.h">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtMoc>
+    <QtMoc Include="UI\AddTextSourceDlg.h">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="UI\forms\BarrageAssistantDlg.ui">
+      <Filter>UI\forms\Barrage assistant</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CustomUnderLineButton.ui">
+      <Filter>UI\forms\Common component</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\TipsDlg.ui">
+      <Filter>UI\forms\Common component</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CAccountLoginWidget.ui">
+      <Filter>UI\forms\Login</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CLoginDlg.ui">
+      <Filter>UI\forms\Login</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CLoginDlg-bak.ui">
+      <Filter>UI\forms\Login</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CPhoneLoginWidget.ui">
+      <Filter>UI\forms\Login</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\jiaodayPayConfirmDlg.ui">
+      <Filter>UI\forms\Red envelope</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\RedEnvelopeDlg.ui">
+      <Filter>UI\forms\Red envelope</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\RoomManageAssistantDlg.ui">
+      <Filter>UI\forms\RoomManage assistant</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\ExitAppTipsDlg.ui">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\FeedbackDlg.ui">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\jiaodayLiveAboutDlg.ui">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\SettingsIniDlg.ui">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\SystemSettingsDlg.ui">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\UpdateTipsDlg.ui">
+      <Filter>UI\forms\System Settings</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AutoConfigFinishPage.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AutoConfigStartPage.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AutoConfigStreamPage.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AutoConfigTestPage.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AutoConfigVideoPage.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSAbout.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSBasic.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSBasic-bak.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSBasicFilters.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSBasicInteraction.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSBasicSettings.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSBasicSourceSelect.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSBasicTransform.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSLogReply.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSRemux.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OBSUpdate.ui">
+      <Filter>UI\forms\Obs window</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CBasketballSW.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CDisplayUserInfoWidget.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CFootballSW.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CInfoDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CjiaodayLiveWindow.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CjiaodayMainWidget.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CLiveContentSelectPromptDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CLiveScheduleWidget.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\ColorSelect.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CPromptDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CSynthesisSW.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CUniversalPromptDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CUniversalSW.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\DialogButtonBottom.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\GroupChatSettingsDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\LayoutAndDisplay.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\NameDialog.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\OffcastStatisticsDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\PlayMediaLitItem.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\TestWeb.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AudioControlWindow.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\BroadcastReminderDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CLiveContentSelectionDlg.ui">
+      <Filter>UI\forms</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CustomLoopButton.ui">
+      <Filter>UI\forms\Common component</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\LiveBattleDlg.ui">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtUic>
+    <QtUic Include="agora\src\forms\AgoraBasic.ui">
+      <Filter>agora\src</Filter>
+    </QtUic>
+    <QtUic Include="agora\src\forms\AgoraSettings.ui">
+      <Filter>agora\src</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\FriendListDlg.ui">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\CaptureViewDlg.ui">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\PkInvate.ui">
+      <Filter>UI\forms\Live battle</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AddCameraSourceDlg.ui">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AddCaptureSourceDlg.ui">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AddFullScreenSourceDlg.ui">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AddImageSourceDlg.ui">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AddLiveSourceDlg.ui">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AddMediaSourceDlg.ui">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtUic>
+    <QtUic Include="UI\forms\AddTextSourceDlg.ui">
+      <Filter>UI\forms\AddSource</Filter>
+    </QtUic>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="jiaodayLive.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtRcc Include="obs.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="jiaodayLive.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="jiaodayLive.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="obs\libobs\CMakeLists.txt">
+      <Filter>libobs</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="obs\libobs\libobs.pc.in">
+      <Filter>libobs</Filter>
+    </None>
+    <None Include="obs\libobs\LibObsConfig.cmake.in">
+      <Filter>libobs</Filter>
+    </None>
+    <None Include="obs\libobs\LibObsConfigVersion.cmake.in">
+      <Filter>libobs</Filter>
+    </None>
+    <None Include="obs\libobs\obs-cocoa.m">
+      <Filter>libobs</Filter>
+    </None>
+    <None Include="obs\libobs\obsconfig.h.in">
+      <Filter>libobs</Filter>
+    </None>
+  </ItemGroup>
+</Project>
